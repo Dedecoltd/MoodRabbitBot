@@ -1,0 +1,1 @@
+print("✅ MoodRabbitBot test successful!")
